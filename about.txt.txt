@@ -1,0 +1,3 @@
+Name: Om Gutty
+Role: QA
+Learning: Git & GitHub
